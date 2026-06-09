@@ -1,6 +1,35 @@
+---
+title: "WriterHelper"
+description: "A 15-agent + 1 orchestrator prompt system for writing fantasy novels, grounded in the craft techniques of Sanderson, Hayes, Wight, Ring, and Shirtaloon."
+author: "Jason Taylor"
+role: "Product Manager"
+status: "complete"
+ai_role: "downstream consumer of the prompt system — AI is used by authors loading these prompts; Jason authored all 16 prompt files through craft research"
+tech_stack: ["Markdown", "Prompt Engineering"]
+pm_skills: ["domain research", "information architecture", "multi-agent system design", "expert knowledge encoding", "routing design"]
+keywords: ["fantasy writing", "prompt engineering", "Brandon Sanderson", "progression fiction", "multi-agent system", "creative writing", "magic systems"]
+date_completed: "2026-03"
+---
+
 # WriterHelper — Fantasy Novel Multi-Agent System
 
 > A 14-agent + 1 orchestrator prompt system for writing fantasy novels, built from the craft principles of Sanderson, Hayes, Will Wight, Seth Ring, and Shirtaloon.
+
+---
+
+## What This Is
+
+Generic AI writing tools give generic advice. They don't know Sanderson's Laws of Magic, they don't know what the "99% rule" means for antagonist design, they don't know the difference between a hard and soft magic system. WriterHelper is for writers who want AI assistance that speaks the craft language of progression fiction and epic fantasy.
+
+Fifteen prompt files, each a standalone specialist: magic system design, character arcs, combat writing, pacing, dialogue, lore and foreshadowing, and more. Each agent encodes the specific craft techniques of Sanderson, Hayes, Wight, Ring, and Shirtaloon — not generic writing advice. Load any specialist directly as a system prompt, or use the orchestrator to route across all 14.
+
+**My role:** Deep craft research across 5 authors' published techniques, encoding those principles into structured specialist prompts, designing the routing architecture and initialization order, authoring all 16 files.
+**AI's role:** Downstream consumer — AI is what authors use when they load these prompts. Jason authored the system; AI executes it.
+
+**What this is not:**
+- A writing app or word processor — just prompt files you load into any LLM
+- Generic writing advice — every agent is grounded in specific author craft research
+- Code-dependent — production-ready prompts, no build step required
 
 ---
 
@@ -14,9 +43,11 @@
 
 ---
 
-## System Overview
+## Results & Impact
 
-This is a 14-agent + 1 orchestrator prompt system for writing fantasy novels. Each agent is a standalone specialist prompt file (`.md`) that can be loaded into any LLM (Claude, GPT-4o, Gemini, etc.) as a system prompt, or chained together via an orchestration layer (LangChain, LangGraph, AutoGen, etc.).
+- **Coverage:** 15 specialist agents covering every major craft domain — character, magic, worldbuilding, combat, pacing, dialogue, lore, and more.
+- **Research depth:** Each agent encodes author-specific techniques drawn from published works, interviews, and craft writing across 5 authors.
+- **What I learned:** Specialization beats generalism. A magic system agent that knows Sanderson's Laws by name outperforms a general writing agent on the same question every time. The design work is in the research, not the prompts.
 
 ---
 
@@ -102,6 +133,24 @@ To specialize any agent for your project:
 
 ---
 
+## Challenges & Decisions
+
+### Specialist agents vs. a single general writing agent
+**Problem:** A single "writing coach" prompt handles everything generically. Sanderson's magic system principles and Hayes' character-first approach require different frameworks — one agent can't hold both with fidelity.
+**Decision:** 14 specialist agents plus 1 orchestrator. Each agent owns one domain and encodes the specific techniques of authors who excel in that domain.
+**Tradeoff:** 16 files to maintain. Users need to know which specialist to load, or use the orchestrator for routing.
+**Outcome:** Specialists answer domain questions with real craft precision. The magic system agent knows what makes a hard magic system work. The combat agent knows the four-phase structure. Neither would work as well if combined.
+
+### Routing vs. direct loading
+**Problem:** A writer who needs help with "the pacing of this fight scene" is crossing at least three domains — combat, pacing, and possibly character psychology. Which agent do they load?
+**Decision:** Build an orchestrator that routes across all 14, with an explicit initialization order for new projects and a sequential handoff approach for cross-domain problems.
+**Tradeoff:** The orchestrator adds complexity. A single-agent load is simpler if the user knows what they need.
+**Outcome:** The orchestrator handles the most common case (cross-domain problem, unclear which specialist). Direct load is still available for users who know their domain.
+
+---
+
 ## How This Was Built
 
-This started as a research project into what makes the best fantasy writers in the progression fiction and epic fantasy genres actually work. Each author was analyzed for their specific craft techniques — Sanderson's Laws, Hayes' character-first approach, Wight's progression mechanics, Ring's pacing, Shirtaloon's tonal balance — and those principles were encoded into discrete specialist prompts. The orchestrator exists to route between them so you don't have to manage context manually across all 14 agents.
+This started as a research project into what makes the best writers in progression fiction and epic fantasy actually work. I analyzed each author's specific craft techniques (Sanderson's Laws, Hayes' character-first approach, Wight's progression mechanics, Ring's pacing, Shirtaloon's tonal balance) and encoded those principles into discrete specialist prompts. The orchestrator routes between them so you don't manage context manually across all 14 agents.
+
+It's a personal passion project. It's also the same systems thinking that goes into production AI pipelines applied to a creative domain: specialization, routing, context handoff, initialization order. The research process (deep analysis of craft techniques across five authors, encoded into structured prompts) is the same product thinking I apply to technical work.
