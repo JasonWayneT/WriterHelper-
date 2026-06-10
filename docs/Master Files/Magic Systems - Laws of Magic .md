@@ -113,4 +113,3 @@ DECISION_LOGIC:
 
 ---
 
-**Would you like me to help you brainstorm some "tertiary consequences" for a specific magic power you're developing?**

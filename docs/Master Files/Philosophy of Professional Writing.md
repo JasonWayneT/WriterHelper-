@@ -167,3 +167,26 @@ Create a separate document (The Revision Guide) and list your goals in order of 
 - [ ] **Verification:** Once the "Bug List" is checked off, send the manuscript to a *new* set of readers to verify the fixes didn't introduce new errors.
 
 > **Expert Tip:** Don't just "edit" as you go. Finish the draft, create the Guide, and execute the plan. A completed ugly book is infinitely more valuable than a perfect first chapter.
+---
+
+## 9. The Human Voice & Anti-AI Stylization
+
+Professional writing requires a distinct, human "thumbprint" that avoids the predictable tropes of modern Large Language Models (LLMs). To maintain immersion, the prose must feel grounded, varied, and specific.
+
+### ?? The "AI-Obvious" Blacklist
+*   **Punctuation:** Do not use em-dashes (—). They are a high-frequency marker for AI-generated text. Use commas, periods, or semi-colons for rhythm instead.
+*   **The "Rule of Three" (Emphasis):** Avoid sequences of three short, punchy sentences (e.g., He saw the god. He felt the cold. He ran.). This is a standard AI structural fallback.
+*   **"Not A but B" (The Pivot):** Avoid the repetitive contrast structure (e.g., It wasn't a garden, but a laboratory.).
+*   **Purple Prose Adjectives:** Avoid ethereal, visceral, tapestry, shiver, vibrant, dance of shadows, or anything that sounds like a movie trailer summary.
+
+### ?? Human-Centric Diction
+*   **Sensory Specificity:** Instead of "visceral pain," describe "the copper taste of blood" or "the way the air turned to thick, hot oil in the throat."
+*   **Sentence Variance:** Intentionally vary sentence lengths. Avoid a rhythmic pattern where every sentence is roughly the same complexity. 
+*   **Asymmetry:** Human thought is often asymmetrical. Avoid perfectly balanced descriptions (e.g., "The King was red, and the Queen was blue"). Instead, focus on a single, striking detail.
+*   **Dialogue Naturalism:** Real people use fragments and rarely speak in perfectly logical, persuasive paragraphs. 
+
+### ?? Guidelines for Narrative Progress
+*   **The "Grounding" Test:** If a scene feels "cinematic" but has no specific sensory details (smell, texture, localized temperature), it is likely following an AI template.
+*   **Agency Check:** Ensure characters are taking specific, flawed actions. Avoid "the weight of the process" or "the destiny of the cores" as abstract agents. Keep the focus on the meat and bone.
+
+> **Expert Tip:** AI writes in "averages." To sound human, you must write in "specifics." A single jagged, oddly-colored rock is more evocative than a "shimmering, ethereal landscape."
